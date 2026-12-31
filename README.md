@@ -1,28 +1,32 @@
-# Basic Network Sniffer
+# Phishing Awareness Project
 
-## Project overview
-This is a small beginner Python project that uses Scapy to capture IP packets and display basic packet metadata.
+## Introduction
+This is a beginner-level cybersecurity project
+focused on understanding phishing attacks and
+learning how to identify suspicious emails,
+messages and websites.
 
-## Information displayed
-- Timestamp
-- Protocol (TCP, UDP, ICMP or Other)
-- Source and destination IP addresses
-- Source and destination ports when available
+## Objectives
+- Understand phishing attacks.
+- Identify suspicious links and emails.
+- Learn common phishing techniques.
+- Follow safe online practices.
 
-The script does not display or save packet payloads.
+## Topics Covered
+- Introduction to phishing.
+- Common types of phishing.
+- Warning signs of phishing emails.
+- Safe browsing practices.
+- Protecting personal information.
 
-## Requirements
-- Python 3
-- Scapy (`pip install -r requirements.txt`)
-- Packet-capture permissions on the computer
+## What I Learned
+Through this project, I learned how phishing
+attacks work and how to identify suspicious
+online activities.
 
-## Run
-```bash
-python -m pip install -r requirements.txt
-python sniffer.py
-```
+## Conclusion
+This project helped me understand the importance
+of cybersecurity awareness and safe internet usage.
 
-Depending on the operating system, administrator/root privileges and a packet-capture driver may be required.
-
-## Responsible use
-Only capture traffic on your own device or a network for which you have explicit permission. Do not use this project to inspect other people's traffic. Test it in an authorised lab and add your own genuine screenshots and observations.
+## Disclaimer
+This project is created for educational purposes.
